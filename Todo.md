@@ -8,3 +8,4 @@
 * [ ] Spot from member page
 * [ ] Spot should go away when scrolling
 * [ ] Push Notifications
+* [ ] SFX
