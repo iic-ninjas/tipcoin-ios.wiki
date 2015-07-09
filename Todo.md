@@ -9,3 +9,5 @@
 * [ ] Spot should go away when scrolling
 * [ ] Push Notifications
 * [ ] SFX
+* [ ] Cache All Memberships and current group info
+* [ ] In menu show number of people in group (design)
